@@ -1,0 +1,28 @@
+
+//Find the Largest of two numbers//
+
+let s=54
+let t=88
+
+if(t>=s){
+    console.log(" The largest number is", (t))
+}
+else if(s>=t){
+    console.log("The largest number is", (s))
+}
+else{
+    console.log("Both numbers are equal")
+}
+
+//Find the largest of three numbers//
+
+let num1=88
+let num2=64
+let num3=98
+
+let val
+{
+    val=Math.max(num1,num2,num3)
+}
+
+console.log(val)

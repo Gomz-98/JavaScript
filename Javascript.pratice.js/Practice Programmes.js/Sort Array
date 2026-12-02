@@ -1,0 +1,15 @@
+
+
+//To sort an array//
+
+function array(arr){
+
+    return arr.sort()
+}
+
+console.log(array([10,87,56,44]))
+
+
+//Find the missing number//
+
+let array=[1,2,4,5,6]

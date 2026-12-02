@@ -1,0 +1,30 @@
+
+//check whether number is even or odd//
+
+let n=8;
+
+if(n%2==0){
+    console.log("Even Number")
+}
+else(
+    console.log("Odd Number")
+)
+
+
+
+//To check whether the year is leap year or not//
+
+let year=2026
+
+if(year%4==0){
+        console.log("Leap year")
+    }
+else if(year%400==0){
+    console.log("Leap year")
+}
+else if(year%100==0){
+    console.log("Leap year")
+}
+else{
+    console.log("Not a Leap year")
+}

@@ -1,0 +1,23 @@
+
+//To check whethr the given number is palindrome//
+
+function isPalindrome(n){
+    let string=n.toString();
+    let reversedstring=string.split('').reverse().join('');
+    return string===reversedstring;
+}
+console.log(isPalindrome(12321))
+
+
+
+//To check whther a string is palindrome//
+
+function string(b){
+    let string=b.toString()
+    let reversedstring=string.split('').reverse().join('')
+    return string===reversedstring
+}
+
+console.log(string("carrace"))
+console.log(string("tat"))
+console.log(string("tap"))

@@ -1,0 +1,19 @@
+
+//swap using third variable//
+let a=5;
+let b=6;
+let c=a;
+
+a=b;
+b=c;
+
+console.log(a,b)
+
+//swap without third variable//
+
+let x=5;
+let y=10;
+
+[x,y]=[y,x]
+
+console.log(x,y)

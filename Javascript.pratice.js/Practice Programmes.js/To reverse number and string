@@ -1,0 +1,11 @@
+//To reverse a number//
+
+let m=12345
+
+console.log(m.toString().split("").reverse().join(""))
+
+//Reverse a string//
+
+let name='Gomathi'
+
+console.log(name.split('').reverse().join(''))
