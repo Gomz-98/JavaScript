@@ -9,7 +9,6 @@ test('Locateproductname',async({page})=>{
     const producttitle="IQz11";
     console.log("Print Product name", producttitle);
 
-    await page.waitForTimeout(3000);
-
+    await page.waitForTimeout(3000) 
 })
 
