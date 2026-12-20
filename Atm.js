@@ -1,11 +1,3 @@
-// Online JavaScript compiler (editor)
-// Write and run JavaScript online using this JS editor.
-
-//Functions are used to perform set of operations or task
-//Function can executed when it is called 
-//Function is reusable block{} of code 
-//if a variables passes through a fuction is known as paramater (a,b)
-
 const prompt=require("prompt-sync")({sigint:true});
 let mypin =  9090;
 let mybalance = 10000;
